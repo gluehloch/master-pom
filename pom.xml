@@ -27,7 +27,7 @@
 
     <scm>
         <connection>scm:git:ssh@github.com:gluehloch/master-pom.git</connection>
-        <developerConnection>scm:git:ssh@github.com:gluehloch/master-pom.git</developerConnection>
+        <developerConnection>scm:git:git@github.com:gluehloch/master-pom.git</developerConnection>
         <url>https://github.com/gluehloch/master-pom</url>
         <tag>master-pom-16.1-java25</tag>
     </scm>
