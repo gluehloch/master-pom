@@ -13,6 +13,16 @@
         </release>
 
         <!-- Released -->
+        <release version="awtools master pom 16.1-java25" date="2025-12-22" description="JDK 25">
+            <action dev="andrewinkler" type="fix" date="2025-12-22">
+                Fix: maven-compiler-configuration: 21 -> 25.
+            </action>
+            <action dev="andrewinkler" type="update" date="2026-12-22">
+                Update com.github.danielflowers.mavenplugin to version 1.14.0
+            </action>
+        </release>
+
+        <!-- Released -->
         <release version="awtools master pom 16-java25" date="2025-11-08" description="JDK 25">
             <action dev="andrewinkler" type="update" date="2025-10-12">
                 JDK 25. And several plugin updates...
